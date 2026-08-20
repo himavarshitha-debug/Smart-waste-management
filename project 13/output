@@ -1,0 +1,89 @@
+SMART WASTE MANAGEMENT SYSTEM
+
+===================================
+SMART WASTE MANAGEMENT SYSTEM
+=============================
+
+1. Add Waste Bin
+2. View All Bins
+3. Update Fill Level
+4. Check Collection Alerts
+5. Record Waste Collection
+6. Exit
+   ===================================
+
+Enter your choice: 1
+
+Enter Bin ID: B101
+Enter Bin Location: College Campus
+Enter Waste Type (Dry/Wet/Mixed): Dry
+Enter Current Fill Level (%): 40
+
+Bin added successfully.
+
+Enter your choice: 1
+
+Enter Bin ID: B102
+Enter Bin Location: Main Road
+Enter Waste Type (Dry/Wet/Mixed): Wet
+Enter Current Fill Level (%): 95
+
+Bin added successfully.
+
+Enter your choice: 2
+
+----- BIN DETAILS -----
+Bin ID      : B101
+Location    : College Campus
+Waste Type  : Dry
+Fill Level  : 40.0 %
+Status      : NORMAL
+--------------------
+
+Bin ID      : B102
+Location    : Main Road
+Waste Type  : Wet
+Fill Level  : 95.0 %
+Status      : COLLECTION REQUIRED
+---------------------------------
+
+Enter your choice: 4
+
+----- WASTE COLLECTION ALERTS -----
+
+ALERT!
+Bin ID : B102
+Location : Main Road
+Fill Level : 95.0 %
+Collection is required.
+-----------------------
+
+Enter your choice: 5
+
+Enter Bin ID: B102
+
+Waste collected successfully.
+Collected Waste Type: Wet
+Previous Fill Level: 95.0 %
+Bin fill level reset to 0%.
+
+Enter your choice: 2
+
+----- BIN DETAILS -----
+Bin ID      : B101
+Location    : College Campus
+Waste Type  : Dry
+Fill Level  : 40.0 %
+Status      : NORMAL
+--------------------
+
+Bin ID      : B102
+Location    : Main Road
+Waste Type  : Wet
+Fill Level  : 0 %
+Status      : NORMAL
+--------------------
+
+Enter your choice: 6
+
+Thank you for using Smart Waste Management System.
